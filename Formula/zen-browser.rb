@@ -5,9 +5,9 @@ class ZenBrowser < Formula
   desc "Welcome to a calmer internet"
   homepage "https://zen-browser.app"
   arch = Hardware::CPU.intel? ? "x86_64" : "aarch64"
-  version_str = "1.25.1b"
-  main_sha256 = "366cc544f6b4b041815e7f4752edc2b491e6a8b0a943d2bcb04fe7cd945aff29"
-  metadata_sha256 = "f3193f903c620dffd5bf0b79987b358ac5f541db2272b63a16372121640eca1f"
+  version_str = "1.26b"
+  main_sha256 = "2996c430c1d3e69cc0e18d562d42beaf10749a6b44c8f9104e145cee1e7f951d"
+  metadata_sha256 = "bc0ad3496e36b9a8ac30d371a5637d62fe356bfe65fdc82f55c0395fb82f097d"
   url "https://github.com/zen-browser/desktop/releases/download/#{version_str}/zen.linux-#{arch}.tar.xz"
   sha256 main_sha256
   license "MPL-2.0"
